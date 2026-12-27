@@ -6,3 +6,6 @@ dist/
 *.dmg
 *.pdb
 *.d
+~/
+*.key
+*.key.pub
