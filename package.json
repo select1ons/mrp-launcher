@@ -1,0 +1,14 @@
+{
+  "name": "mmp-launcher",
+  "private": true,
+  "scripts": {
+    "tauri": "tauri",
+    "release": "node release.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  },
+  "dependencies": {
+    "@tauri-apps/plugin-opener": "^2.7.3"
+  }
+}
